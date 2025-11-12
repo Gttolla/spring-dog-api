@@ -1,10 +1,10 @@
-package com.provateste.prova_teste.mappers;
+package com.dogapi.dogapi.mappers;
 
 import java.util.stream.Collectors;
 
-import com.provateste.prova_teste.dtos.DogRequest;
-import com.provateste.prova_teste.dtos.DogResponse;
-import com.provateste.prova_teste.entities.Dog;
+import com.dogapi.dogapi.dtos.DogRequest;
+import com.dogapi.dogapi.dtos.DogResponse;
+import com.dogapi.dogapi.entities.Dog;
 
 public class DogMapper {
     

@@ -1,4 +1,4 @@
-package com.provateste.prova_teste.controllers;
+package com.dogapi.dogapi.controllers;
 
 import java.net.URI;
 import java.util.List;
@@ -16,9 +16,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
-import com.provateste.prova_teste.dtos.DogRequest;
-import com.provateste.prova_teste.dtos.DogResponse;
-import com.provateste.prova_teste.services.DogService;
+import com.dogapi.dogapi.dtos.DogRequest;
+import com.dogapi.dogapi.dtos.DogResponse;
+import com.dogapi.dogapi.services.DogService;
 
 import jakarta.validation.Valid;
 

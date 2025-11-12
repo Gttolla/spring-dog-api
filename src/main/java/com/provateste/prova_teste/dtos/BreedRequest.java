@@ -1,4 +1,4 @@
-package com.provateste.prova_teste.dtos;
+package com.dogapi.dogapi.dtos;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

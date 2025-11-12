@@ -1,8 +1,8 @@
-package com.provateste.prova_teste.mappers;
+package com.dogapi.dogapi.mappers;
 
-import com.provateste.prova_teste.dtos.BreedRequest;
-import com.provateste.prova_teste.dtos.BreedResponse;
-import com.provateste.prova_teste.entities.Breed;
+import com.dogapi.dogapi.dtos.BreedRequest;
+import com.dogapi.dogapi.dtos.BreedResponse;
+import com.dogapi.dogapi.entities.Breed;
 
 public class BreedMapper {
     

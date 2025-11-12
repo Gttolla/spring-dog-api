@@ -1,4 +1,4 @@
-package com.provateste.prova_teste.services;
+package com.dogapi.dogapi.services;
 
 import java.util.HashSet;
 import java.util.List;
@@ -7,15 +7,15 @@ import java.util.Set;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.provateste.prova_teste.dtos.DogRequest;
-import com.provateste.prova_teste.dtos.DogResponse;
-import com.provateste.prova_teste.entities.Breed;
-import com.provateste.prova_teste.entities.Dog;
-import com.provateste.prova_teste.entities.Owner;
-import com.provateste.prova_teste.mappers.DogMapper;
-import com.provateste.prova_teste.repositories.BreedRepository;
-import com.provateste.prova_teste.repositories.DogRepository;
-import com.provateste.prova_teste.repositories.OwnerRepository;
+import com.dogapi.dogapi.dtos.DogRequest;
+import com.dogapi.dogapi.dtos.DogResponse;
+import com.dogapi.dogapi.entities.Breed;
+import com.dogapi.dogapi.entities.Dog;
+import com.dogapi.dogapi.entities.Owner;
+import com.dogapi.dogapi.mappers.DogMapper;
+import com.dogapi.dogapi.repositories.BreedRepository;
+import com.dogapi.dogapi.repositories.DogRepository;
+import com.dogapi.dogapi.repositories.OwnerRepository;
 
 import jakarta.persistence.EntityNotFoundException;
 

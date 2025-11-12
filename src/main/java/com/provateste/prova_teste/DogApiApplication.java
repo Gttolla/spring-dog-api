@@ -1,13 +1,13 @@
-package com.provateste.prova_teste;
+package com.dogapi.dogapi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ProvaTesteApplication {
+public class DogApiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ProvaTesteApplication.class, args);
+		SpringApplication.run(DogApiApplication.class, args);
 	}
 
 }

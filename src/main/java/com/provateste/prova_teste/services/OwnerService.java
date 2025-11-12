@@ -1,13 +1,13 @@
-package com.provateste.prova_teste.services;
+package com.dogapi.dogapi.services;
 
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.provateste.prova_teste.dtos.OwnerResponse;
-import com.provateste.prova_teste.mappers.OwnerMapper;
-import com.provateste.prova_teste.repositories.OwnerRepository;
+import com.dogapi.dogapi.dtos.OwnerResponse;
+import com.dogapi.dogapi.mappers.OwnerMapper;
+import com.dogapi.dogapi.repositories.OwnerRepository;
 
 @Service
 public class OwnerService {

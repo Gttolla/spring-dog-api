@@ -1,4 +1,4 @@
-package com.provateste.prova_teste.controllers.exceptions;
+package com.dogapi.dogapi.controllers.exceptions;
 
 import java.time.Instant;
 

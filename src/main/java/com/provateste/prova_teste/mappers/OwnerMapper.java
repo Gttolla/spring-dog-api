@@ -1,8 +1,8 @@
-package com.provateste.prova_teste.mappers;
+package com.dogapi.dogapi.mappers;
 
-import com.provateste.prova_teste.dtos.OwnerRequest;
-import com.provateste.prova_teste.dtos.OwnerResponse;
-import com.provateste.prova_teste.entities.Owner;
+import com.dogapi.dogapi.dtos.OwnerRequest;
+import com.dogapi.dogapi.dtos.OwnerResponse;
+import com.dogapi.dogapi.entities.Owner;
 
 public class OwnerMapper {
 

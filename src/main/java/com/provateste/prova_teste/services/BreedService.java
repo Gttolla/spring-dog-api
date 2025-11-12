@@ -1,13 +1,13 @@
-package com.provateste.prova_teste.services;
+package com.dogapi.dogapi.services;
 
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.provateste.prova_teste.dtos.BreedResponse;
-import com.provateste.prova_teste.mappers.BreedMapper;
-import com.provateste.prova_teste.repositories.BreedRepository;
+import com.dogapi.dogapi.dtos.BreedResponse;
+import com.dogapi.dogapi.mappers.BreedMapper;
+import com.dogapi.dogapi.repositories.BreedRepository;
 
 @Service
 public class BreedService {

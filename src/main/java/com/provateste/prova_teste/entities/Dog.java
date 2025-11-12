@@ -1,4 +1,4 @@
-package com.provateste.prova_teste.entities;
+package com.dogapi.dogapi.entities;
 
 import java.io.Serializable;
 import java.util.HashSet;

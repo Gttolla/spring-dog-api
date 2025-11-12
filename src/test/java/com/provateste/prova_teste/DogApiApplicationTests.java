@@ -1,10 +1,10 @@
-package com.provateste.prova_teste;
+package com.dogapi.dogapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ProvaTesteApplicationTests {
+class DogApiApplicationTests {
 
 	@Test
 	void contextLoads() {
